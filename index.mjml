@@ -1,0 +1,178 @@
+<mjml>
+
+  <mj-head>
+
+    <mj-attributes>
+      <mj-text  font-family="sans-serif" />
+      <mj-section background-color="#fff" />
+    </mj-attributes>
+    <mj-style>
+     @media (max-width: 480px) {
+      
+      .bt-1 a{
+      font-size: 13px !important;
+      }
+      
+      .bt-1{
+      padding: 0px 0px 20px 0 !important;
+      
+      }
+      .bt-1 table{
+      padding: 0px 0px 20px 0 !important;
+      width: 70% !important;
+      
+      }
+       
+      .pd-1{
+      padding: 30px 40px  !important;
+      
+      }
+      .img td{
+      width: 200px !important;
+      
+      }
+      
+      .fs-14{
+      padding: 10px 20px 10px 10px !important;
+      
+      }
+      .bt-2 table{
+      padding: 0px 0px 0px 0 !important;
+      width: 90% !important;
+      
+      }
+      .social{
+      padding: 0px 10px !important;
+      }
+      
+      }
+    </mj-style>
+
+  </mj-head>
+<mj-body background-color="#fff" width="500px">
+  <mj-wrapper padding="40px 0px 0" >
+  <mj-section padding="15px" background-color="rgb(0, 51, 153)" border-radius="20px 20px 0px 0px"></mj-section>
+    </mj-wrapper>
+  <mj-wrapper   background-color="#fff" background-url="https://cdn.warriors.com/images/GSW-INS-Offseason-Weekly-Discovery-20201019-01.jpg" full-width="full-width" padding="0px"  >
+    <mj-section background-color="rgb(0, 51, 153)" padding="0 0 20px 0" >
+      <mj-group>
+      <mj-column width="50%">
+       <mj-image padding="0px" align="right" width="175px" src="https://www.nba.com/resources/static/team/v2/warriors/images/WarriorsInsiderHeader_300x60.png"></mj-image>
+      </mj-column>
+      <mj-column width="50%" >
+        <mj-image padding="0px" align="center" width="75px" src="https://www.nba.com/.element/media/2.0/teamsites/warriors/images/GSW-DubsWeekly_300X100.png"></mj-image>
+      </mj-column>
+        </mj-group>
+    </mj-section>
+    <mj-section padding="0">
+      <mj-column>
+        <mj-image href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98efc24&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=OuoWkAXMVen8mDZerGjrd8zn3gBGm8FzKeANSDggl4c" src="https://www.nba.com/.element/media/2.0/teamsites/warriors/images/GSW_BM_20201016_Draft_Email_Follow_Us_Twitter_GFX-03.jpg" width="500px" fluid-on-mobile="true" padding="0" ></mj-image>
+        <mj-image padding="0" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98efc2b&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=N_3nDMw4xts1KJMtwiDPg5mcAOlEPxgf-xVCMvU2weE" src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-01.gif" width="500px"></mj-image>
+        <mj-text css-class="pd-1" align="left" font-weight="500" font-family="sans-serif" line-height="1.3" color="#000" container-background-color="rgb(255, 203, 61)" font-size="14px" padding="30px 60px">With the 2020 NBA Draft fast approaching, Warriors broadcaster Tim Roye talks to media members around the league about their team's lottery selection.</mj-text>
+        <mj-button css-class="bt-1" align="center" background-color="rgb(0, 51, 153)" border-radius="25px" padding="0 0 15px 0" font-weight="700" width="50%" inner-padding="10px 0" container-background-color="rgb(255, 203, 61)"><a href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01ea&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=k_dzyN4Yg_HFuia6z3zV6zu6K8138m5pQMLdaTag3AE" style="font-size:14px; color:rgb(255, 255, 255); text-decoration:none;">Listen Now</a></mj-button>
+        
+        
+        
+        <mj-divider  width="85%" container-background-color="rgb(255, 203, 61)" padding="30px 30px" border-color="#fff" border-width="2px" ></mj-divider>
+        <mj-image css-class="img" padding="0" align="center" width="320px" container-background-color="rgb(255, 203, 61)" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01eb&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=nJPRCnnTEvAz-i-dwMhBROgFglI5KHM0dsJjdgZjcdI" src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW_BM_20200929_2020_Draft_Dubs_Draft_Room_Primary_Fullclr_Logo.png"></mj-image>
+        <mj-text css-class="pd-1" padding="30px 60px" align="left" font-size="14px" color="#000" font-family="sans-serif" line-height="1.3" container-background-color="rgb(255, 203, 61)"  ><strong>Join Us Virtually On Draft Night:</span></strong> &nbsp;</span><span style="font-size:14px;">Save your spot in the Dubs Draft Room, presented by Chase, for Warriors Draft content, exclusive interviews and giveaways!</mj-text>
+       <mj-button css-class="bt-1" align="center" background-color="rgb(0, 51, 153)" border-radius="25px" padding="0 0 15px 0" font-weight="700" width="50%" inner-padding="10px 0" container-background-color="rgb(255, 203, 61)"><a href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01ea&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=k_dzyN4Yg_HFuia6z3zV6zu6K8138m5pQMLdaTag3AE" style="font-size:14px; color:rgb(255, 255, 255); text-decoration:none;">RSVP</a></mj-button>
+      <mj-image container-background-color="rgb(0, 51, 153)" padding="0" width="500px"  src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SuperDormant-Offseason-Draft-NonBayArea-20201106-03.png"></mj-image>
+      <mj-image align="center" padding="0 0 40px 0" width="125px" container-background-color="rgb(0, 51, 153)" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01ef&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=JcoHN50vgViZRzWgjF53wEjILMPL_rILiRCaAtNKU5I" src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Reminder-20201105-08.jpg"></mj-image>
+      <mj-image align="center" padding="0 0 30px 0" container-background-color="rgb(0, 51, 153)" width="250px"  href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01ef&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=JcoHN50vgViZRzWgjF53wEjILMPL_rILiRCaAtNKU5I"src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-03.png"></mj-image>
+      </mj-column>
+    </mj-section>
+  <mj-section padding="0" background-color="rgb(0, 51, 153)">
+  <mj-group>
+    <mj-column width="50%">
+      <mj-image padding="0" width="220px" src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-06.png" />
+    </mj-column>
+    <mj-column width="50%">
+      <mj-image padding="40px 40px 0 0" width="190px" src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-04.png" />
+      <mj-button align="center" background-color="rgb(252, 205, 76)" border-radius="25px" padding="40px 40px 0 0" font-weight="700" width="100%" inner-padding="10px 0">
+        <a href="#" style="font-size:14px; color:#000; text-decoration:none;">Shop Now</a>
+      </mj-button>
+    </mj-column>
+  </mj-group>
+</mj-section>
+  <mj-section padding="0">
+    <mj-column>
+    <mj-image padding="0" container-background-color="rgb(0, 51, 153)" width="500px" src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-05-v2.png">
+    </mj-image>
+      </mj-column>
+  </mj-section>
+  <mj-section padding="0px 30px" background-color="#DFDFDF">
+  <mj-group>
+    <!-- Tarjeta 1 -->
+    <mj-column width="50%" background-color="#DFDFDF" padding="0px 15px 0 0" >
+      <mj-image src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-08.jpg" width="210px" padding="0px"  />
+      <mj-text css-class="fs-14" align="left" padding="10px 10px 10px 10px" font-weight="700" container-background-color="#fff" font-size="14px" line-height="1.3" color="#000000">Introducing Oakland Forever <a style="font-weight:700;font-size:14px;color:rgb(0, 85, 255);text-decoration-line:none;" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01f3&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=7mnVeq4Y0o4qFNBoeCxMJAkT_dgyNR6WmIWDJGz-EAo">Learn More</a></mj-text>
+    </mj-column>
+
+    <!-- Tarjeta 2 -->
+    <mj-column width="50%" background-color="#DFDFDF" padding="0px 0px 0 15px" >
+      <mj-image src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-09.jpg" width="210px" padding="0px" />
+      <mj-text css-class="fs-14" align="left" padding="10px 10px 10px 10px" font-weight="700" container-background-color="#fff" font-size="14px" line-height="1.3" color="#000000">Oakland's Own Makes History&nbsp <a style="font-weight:700;font-size:14px;color:rgb(0, 85, 255);text-decoration-line:none;" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01f3&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=7mnVeq4Y0o4qFNBoeCxMJAkT_dgyNR6WmIWDJGz-EAo">Learn More</a></mj-text>
+    </mj-column>
+  </mj-group>
+</mj-section>
+  
+  <mj-section background-color="#DFDFDF" padding="30px 30px">
+    <mj-column background-color="#fff" width="440px">
+    <mj-image padding="0" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01f6&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=Ajal6qshczshLAypn_rPtwZr5IUcviZSjH0XiWUyMLI" src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-10.jpg"></mj-image>
+      <mj-text align="left" padding="10px" color="#000" font-size="14px" line-height="1.3" font-weight="normal" font-family="sans-serif"><strong>Warriors &amp; Kaiser Permanente Launch Generation Thrive Virtual Programming:</strong> For educators in the Bay Area, programming will focus on: &nbsp;educator and teacher support, non-profit support and capacity building, and mental health and resilience. <a style="font-weight:700;font-size:14px;color:rgb(0, 85, 255);text-decoration-line:none;" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01f3&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=7mnVeq4Y0o4qFNBoeCxMJAkT_dgyNR6WmIWDJGz-EAo">Learn More</a></mj-text>
+  </mj-column>
+  </mj-section>
+  
+  <mj-section padding="0" background-color="#DFDFDF">
+        <mj-column background-color="rgb(0, 51, 153)">
+          <mj-image align="center" padding="0" width="500px" src="https://www.nba.com/resources/static/team/v2/warriors/images/GSW-SF-Offseason-Draft-Discovery-20201109-07.png"></mj-image>
+          <mj-text css-class="pd-1"  align="left" padding="30px 90px 30px 90px" font-size="14px" font-family="sans-serif" font-weight="normal" color="#fff">Kids in grades 3-12 are eligible to try our newly installed Shoot 360 technology with a <strong>FREE</strong> workout in the Warriors Basketball Facility in Oakland.</mj-text>
+        </mj-column>
+      </mj-section>
+  <mj-section padding="0" background-color="rgb(0, 51, 153)">
+    <mj-group>
+      <mj-column>
+        <mj-button css-class="bt-2" align="right" padding="0 10px 60px 0" width="90%" border-radius="25px" background-color="rgb(252, 205, 76)" color="#000" font-weight="700" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01f9&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=b-azOZPYCxAUVkZDHmpmGdCG-QRDSzBiTFqWUVjPm4E" font-size="14px" font-family="sans-serif">Sign Up
+        </mj-button>
+      </mj-column>
+      <mj-column>
+        <mj-button css-class="bt-2" align="left" padding="0 0px 60px 10px" width="90%" border-radius="25px" background-color="rgb(0, 51, 153)" border="1px solid rgb(252, 205, 76)" color="rgb(252, 205, 76)" font-weight="700" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98f01f9&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=b-azOZPYCxAUVkZDHmpmGdCG-QRDSzBiTFqWUVjPm4E" font-size="14px" font-family="sans-serif">Learn More
+        </mj-button>
+      </mj-column>
+    </mj-group>
+  </mj-section>
+  <mj-section padding="30px 0px 0 0" background-color="rgb(252, 205, 76)">
+    <mj-group>
+    <mj-column width="50%">
+     <mj-social css-class="social" align="right" padding="0 30px">
+       <mj-social-element icon-size="25px" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98efc28&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=Nku0ikRkLGbXZMVQ_ke0aoItmvAElaD_HKgHtjnwOyU" src="https://www.nba.com/.element/media/2.0/teamsites/warriors/images/Social-Icon-Facebook.png" alt="Facebook"></mj-social-element>
+       <mj-social-element icon-size="25px" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98efc23&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=Ax5eITYQPqObgmZW8BflxHKc2i2i5TGN0wMBo7c2th8" src="https://www.nba.com/.element/media/2.0/teamsites/warriors/images/Social-Icon-Twitter.png" alt="Twitter"></mj-social-element>
+       <mj-social-element icon-size="25px" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98efc29&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=Yn5nyZTW0ABQPUjGFZX4mbF42uNqCCoyPtbQ66Z3TGU" src="https://www.nba.com/.element/media/2.0/teamsites/warriors/images/Social-Icon-Instagram.png" alt="Instagram"></mj-social-element>
+       <mj-social-element icon-size="25px" href="https://t.email.warriors.com/r/?id=h8f1d74e%2C98f0192%2C98efc25&utm_source=adobe&utm_medium=email&utm_campaign=GSW-SF-Offseason-Draft-Discovery-20201109&s=KRRWYg7o94Kyuh94wuLmw0BQ6MFTsEIv5fw2usG3p8s" src="https://www.nba.com/.element/media/2.0/teamsites/warriors/images/Social-Icon-TikTok.png"></mj-social-element>
+      </mj-social>
+    </mj-column>
+    <mj-column width="50%" >
+      <mj-image align="left" width="100px" padding="0" src="https://www.nba.com/resources/static/team/v2/warriors/images/GE_20191021_WeAreDubNation_LEDs_CH.png"></mj-image>
+    </mj-column>
+      </mj-group>
+  </mj-section>
+    </mj-wrapper>
+  <mj-section background-color="rgb(252, 205, 76)" border-radius="0px 0px 20px 20px">
+  </mj-section>
+  <mj-section background-color="#fff" padding="30px 0">
+    <mj-column>
+      <mj-text padding="0 30px" font-size="10px" font-weight="normal" line-height="1.6" color="#000" font-family="helvetica" align="left"><strong>&nbsp;*20% Off And Free Shipping Over $25:</strong> Purchase select items from shop.warriors.com with promo code &#x201C;DRIBBLE20&#x201D; and receive 20% off, plus get free shipping over $25 (the "Offer"). Offer is non-transferable, has no cash value and is not redeemable for cash or cash equivalent. Offer may be revoked or modified at any time. Offer expires at 11:59 P.M. PST on Wednesday, November 11, 2020. Other restrictions/exclusions may apply.<br>
+        <strong>**Free Shoot 360 Workout:</strong> Get a free 50-minute Shoot 360 workout at the Warriors Basketball Facility in Oakland, CA (the &#x201C;Offer&#x201D;). Offer is non-transferable, has no cash value and is not redeemable for cash or cash equivalent. Offer may be revoked or modified at any time. Other restrictions/exclusions may apply.
+         </mj-text>
+        <mj-text align="center" padding="0 30px" font-size="10px" font-weight="normal" line-height="1.6" color="#000" font-family="helvetica" align="left">This email was sent to hello@SmilesDavis.yeah by <strong>Golden State Warriors</strong> Please add <strong>info@email.warriors.com</strong> to your address book.<br>
+          Want to choose the type of emails you receive? <strong><a href="#" style="text-decoration: none" color="#000000" _label="GSW-Preference" >Manage My Account</a></strong><br>
+          Want to stop receiving all ticketing, news and promotional events? <strong><a href="#" style="text-decoration: none" color="#000000" _type="optout" _label="GSW-Unsubscribe" >Unsubscribe</a></strong><br>
+          © 2020 Golden State Warriors, LLC<br>
+          1 Warriors Way<br>
+          San Francisco, CA 94158
+        </mj-text>
+    </mj-column>
+  </mj-section>
+  </mj-body>
+</mjml>
